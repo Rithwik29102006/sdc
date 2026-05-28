@@ -98,7 +98,7 @@ export default async function EventPage({ params }: EventPageProps) {
           </p>
 
           <a
-            href={event.registrationLink || "#register"}
+            href={event.registrationUrl || "#register"}
             target="_blank"
             rel="noopener noreferrer"
             className="relative inline-flex items-center justify-center rounded-full bg-white px-8 py-4 text-lg font-bold text-black transition-all duration-300 hover:scale-105"
